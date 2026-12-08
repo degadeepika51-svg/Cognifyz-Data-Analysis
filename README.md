@@ -44,7 +44,7 @@ This project focuses on analyzing restaurant data to identify business trends, c
 - Restaurant locations were concentrated around New Delhi, Gurgaon, and Noida.
 
 ## Project Files
-- `Cognifyz Data Analysis.ipynb` – Jupyter Notebook containing the analysis and visualizations.
+- `Welcome_To_Colab.ipynb` – Jupyter Notebook containing the analysis and visualizations.
 - `Dataset .csv` – Restaurant dataset.
 - `Cognifyz Data Analysis Project.zip` – Compressed project files.
 
